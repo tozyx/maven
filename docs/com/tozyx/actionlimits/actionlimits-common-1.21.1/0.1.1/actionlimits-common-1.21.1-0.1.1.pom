@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.tozyx.actionlimits</groupId>
+  <artifactId>actionlimits-common-1.21.1</artifactId>
+  <version>0.1.1</version>
+  <name>Action Limits (common)</name>
+  <url>https://github.com/tozyx/ActionLimits</url>
+  <licenses>
+    <license>
+      <name>GPL-3.0-only with the Minecraft linking exception</name>
+      <url>https://github.com/tozyx/ActionLimits/blob/master/LICENSE</url>
+    </license>
+  </licenses>
+</project>
