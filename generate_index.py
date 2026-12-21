@@ -37,13 +37,17 @@ def home():
     return f"""<section>
 <h2>Action Limits</h2>
 <p>{links}</p>
+<p>Primary · <a href="https://tozyx.github.io/maven/">GitHub Pages</a><br>
+Mirror · <a href="https://tozyx-maven.pages.dev/">Cloudflare Pages</a></p>
 <details><summary>Gradle repository</summary>
 <pre>repositories {{
     maven {{
-        url = 'https://tozyx.github.io/maven/'
+        url = uri(providers.gradleProperty('tozyx_maven_url').getOrElse('https://tozyx.github.io/maven/'))
         content {{ includeGroup 'com.tozyx.actionlimits' }}
     }}
-}}</pre></details>
+}}</pre>
+<p>To switch to the mirror, add this line to <code>gradle.properties</code> and reload Gradle.</p>
+<pre>tozyx_maven_url=https://tozyx-maven.pages.dev/</pre></details>
 </section>"""
 
 
